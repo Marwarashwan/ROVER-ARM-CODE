@@ -1,7 +1,7 @@
 # ROVER-ARM-CODE
 
-```
 #!/usr/bin/env python3
+```
 """
 5-DOF Space Rover Robotic Arm - Python Interface
 Joints: Base Rotation, Shoulder, Elbow, Wrist Pitch, Gripper
